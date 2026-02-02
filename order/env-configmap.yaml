@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: order-service-config
+data:
+  DB_URL: jdbc:postgresql://order-postgres-0.order-postgres.default.svc.cluster.local:5432/orders_db
+
+
